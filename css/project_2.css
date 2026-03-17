@@ -1,0 +1,164 @@
+*{
+    box-sizing: border-box;max-width: 100%;
+}
+.man{
+    display: flex;
+    width: 100%;
+    height: 70px;
+    padding: 2px;
+    color: white;
+    background: rgb(7, 174, 230);
+    margin: 0px;
+}
+.nav{ 
+    height: 300px;
+    width: auto;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white ;
+    text-shadow: o 4px 6px black;
+    position: relative;
+}
+.hot{
+    display: flex;
+    width: 80%;
+    height: 100px;
+    background-color: white;
+    justify-content: center;
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px;
+    gap: 10px;
+   box-shadow: o 10px 15px black;
+    border: 1px solid black;
+    border-radius: 6px;
+}
+.hot input button {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 9px;
+    display: flex;
+} 
+
+.hot button{
+    background: rgb(9, 182, 240); 
+    color: white; 
+    width: 25%;
+    height: 40px;
+        transition: 0.3s ease;
+}
+button:hover {
+     background: rgb(8, 86, 253);
+    color: white;
+
+}
+.rot{
+    width: 100%;
+    height: auto;
+    text-align: center;
+    padding: 50px;
+}
+.tot{
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: space-around;
+    align-items: center;
+}
+.tot .pop {
+    width: 10%;height: 100px;border: 2px solid rgb(8, 187, 247);display: grid;
+    text-align: center; padding: 15px;border-radius: 8px;
+    transition: 0.3s ease;
+}
+.pop:hover {
+    background: rgb(8, 192, 253);
+    color: white;
+}
+.dot {
+display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+justify-content: space-around;
+margin: 10px;
+}
+
+.cot {width: 25%;
+    border-radius: 8px;
+    border: 1px solid rgb(160, 153, 153);
+
+}
+.cot img {
+    width: 100%;
+    height: 200px;
+}
+.lot{
+    width: 100%;
+    height: 200px;
+display: flex;
+justify-content: space-around;
+}
+.foy{ 
+    width: 25%;
+    height: auto;
+    display: grid;
+    padding: 50px;
+    text-align: center;
+    margin: 10px;
+    color: white;
+}
+.wer{
+    display: flex;
+    width: 100%;
+    height: 70px;
+    justify-content: left;
+    padding: 40px;
+}
+.wer .content {
+    display: flex;
+    width: 20%;
+height: 70px;
+
+}
+input {
+    width: 40%;
+    height: 40px;
+    border-radius: 10px;
+border: 1px solid black;
+}
+button{
+    width: 25%;
+    height: 40px;
+     border-radius: 10px;
+}
+.ear {
+    width: 100%;
+    height: 70px;
+    text-align: center;
+}
+.yoi{
+    width: 100%;
+    height: 200px;
+    background: blue;
+    text-align: center;
+    color: white;
+}
+.yoi input {
+    width: 25%;
+    height: 50px;
+    text-align: center;
+
+}
+.yoi button {
+    width: 20%;
+    height: 50px;
+    text-align: center;
+    background: rgb(5, 189, 250);
+}
+
+
+
